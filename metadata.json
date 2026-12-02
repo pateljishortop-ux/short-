@@ -1,0 +1,8 @@
+{
+  "name": "Remix 3D Ludo",
+  "description": "A 3D Ludo board game with 70 procedural 3D characters, automatic dice rolling, camera follow, path highlights, and Hindi/English voice announcements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
